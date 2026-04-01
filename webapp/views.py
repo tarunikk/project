@@ -6,7 +6,8 @@ from django.views.decorators.csrf import csrf_exempt
 
 @login_required
 def deleteView(request, postid):
-    #  try:
+    # Confirm that the user requesting a deletion is the author of the post before deleting it
+    # try:
     #   p = Post.objects.get(pk=request.POST.get('id'))
     #   if p.author == request.user:
     #       p.delete()
