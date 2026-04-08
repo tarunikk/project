@@ -1,7 +1,7 @@
 <h2>Login</h2>
 
 {% if form.errors %}
-  <p>Failed Login for user: {{form.data.username}} with password: {{form.data.password}}</p>
+  <p>Failed Login: {{form.data}}</p>
   <!-- A more secure version that doesn't display unnecessary data about errors:
     <p>Your username and password didn't match. Please try again.</p> -->
 {% endif %}
